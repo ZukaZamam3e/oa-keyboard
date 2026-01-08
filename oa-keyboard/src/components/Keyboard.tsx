@@ -143,7 +143,7 @@ export const Keyboard = () => {
         }}
       >
         {punctuationTopKeys.map((key) => (
-          <Key key={key} label={key} />
+          <Key key={key} label={key} onClick={() => onKeyClick(key)} />
         ))}
       </div>
       <div
@@ -153,7 +153,7 @@ export const Keyboard = () => {
         }}
       >
         {punctuationBottomKeys.map((key) => (
-          <Key key={key} label={key} />
+          <Key key={key} label={key} onClick={() => onKeyClick(key)} />
         ))}
       </div>
       <SpecialKeys
