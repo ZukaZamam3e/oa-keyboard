@@ -1,22 +1,22 @@
 import { Box, Button } from "@mui/material";
 
-interface KeyProps {
+interface FKSpecialKeysProps {
   onSpaceClick?: () => void;
-  onBackspacelick?: () => void;
+  onBackspaceClick?: () => void;
   onShiftClick?: () => void;
   onCapsClick?: () => void;
   shiftActive?: boolean;
   capsLockActive?: boolean;
 }
 
-export const SpecialKeys = ({
+export const FKSpecialKeys = ({
   onSpaceClick,
-  onBackspacelick,
+  onBackspaceClick,
   onShiftClick,
   onCapsClick,
   shiftActive,
   capsLockActive,
-}: KeyProps) => {
+}: FKSpecialKeysProps) => {
   const sxRowKeys = {
     width: "100%",
     display: "grid",
@@ -52,7 +52,7 @@ export const SpecialKeys = ({
         <Button style={sxKey} variant={capsVariant} onClick={onCapsClick}>
           CAPS
         </Button>
-        <Button style={sxKey} variant="outlined" onClick={onBackspacelick}>
+        <Button style={sxKey} variant="outlined" onClick={onBackspaceClick}>
           ←
         </Button>
       </div>

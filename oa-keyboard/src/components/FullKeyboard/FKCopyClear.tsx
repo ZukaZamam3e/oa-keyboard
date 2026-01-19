@@ -1,11 +1,14 @@
 import { Box, Button } from "@mui/material";
 
-interface CopyClearProps {
+interface FKCopyClearProps {
   onCopyClick?: () => void;
   onClearClick?: () => void;
 }
 
-export const CopyClear = ({ onCopyClick, onClearClick }: CopyClearProps) => {
+export const FKCopyClear = ({
+  onCopyClick,
+  onClearClick,
+}: FKCopyClearProps) => {
   const sxKey = {
     height: "var(--key-height)",
     fontSize: "var(--key-font-size)",

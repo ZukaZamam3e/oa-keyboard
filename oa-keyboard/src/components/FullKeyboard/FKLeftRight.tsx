@@ -1,11 +1,14 @@
 import { Box, Button } from "@mui/material";
 
-interface LeftRightProps {
+interface FKLeftRightProps {
   onLeftClick?: () => void;
   onRightClick?: () => void;
 }
 
-export const LeftRight = ({ onLeftClick, onRightClick }: LeftRightProps) => {
+export const FKLeftRight = ({
+  onLeftClick,
+  onRightClick,
+}: FKLeftRightProps) => {
   const sxRowKeys = {
     width: "100%",
     display: "grid",

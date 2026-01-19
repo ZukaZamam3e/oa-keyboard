@@ -1,13 +1,13 @@
 import { Box } from "@mui/material";
-import { CharacterKey } from "./CharacterKey";
-import { Key } from "./Key";
-import { SpecialKeys } from "./SpecialKeys";
+import { CharacterKey } from "../Common/CharacterKey";
+import { Key } from "../Common/Key";
+import { FKSpecialKeys } from "./FKSpecialKeys";
 import { useState } from "react";
-import { CopyClear } from "./CopyClear";
-import { LeftRight } from "./LeftRight";
-import { MessageDisplay } from "./MessageDisplay";
+import { FKCopyClear } from "./FKCopyClear";
+import { FKLeftRight } from "./FKLeftRight";
+import { MessageDisplay } from "../Common/MessageDisplay";
 
-export const Keyboard = () => {
+export const FullKeyboard = () => {
   const [shiftActive, setShiftActive] = useState(false);
   const [capsLockActive, setCapsLockActive] = useState(false);
   const [message, setMessage] = useState("");
@@ -156,16 +156,16 @@ export const Keyboard = () => {
           <Key key={key} label={key} onClick={() => onKeyClick(key)} />
         ))}
       </div>
-      <SpecialKeys
+      <FKSpecialKeys
         onSpaceClick={onSpaceClick}
-        onBackspacelick={onBackspaceClick}
+        onBackspaceClick={onBackspaceClick}
         onShiftClick={onShiftClick}
         onCapsClick={onCapsClick}
         shiftActive={shiftActive}
         capsLockActive={capsLockActive}
       />
-      <CopyClear onCopyClick={onCopyClick} onClearClick={onClearClick} />
-      <LeftRight onLeftClick={onCursorLeft} onRightClick={onCursorRight} />
+      <FKCopyClear onCopyClick={onCopyClick} onClearClick={onClearClick} />
+      <FKLeftRight onLeftClick={onCursorLeft} onRightClick={onCursorRight} />
     </Box>
   );
 };
