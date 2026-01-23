@@ -12,37 +12,39 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  /* Responsive sizes */
-  --message-font-size: 2.5rem;
-  --cursor-height: 2.5rem;
-  --key-height: 70px;
-  --key-font-size: 2.5rem;
-  --grid-gap: 2px;
+  /* Responsive sizes using viewport height for dynamic scaling */
+  /* 5 rows of keys should take up ~80% of screen height */
+  /* Calculation: 80vh / 5 rows = 16vh per row, minus gaps */
+  --message-font-size: 3vh;
+  --cursor-height: 3vh;
+  --key-height: 13vh;
+  --key-font-size: 8vh;
+  --grid-gap: 0.5vh;
   --button-min-width: 0;
-  --button-padding: 2px;
+  --button-padding: 0.3vh 1vh;
 }
 
 @media (min-width: 640px) {
   :root {
-    --message-font-size: 2.5rem;
-    --cursor-height: 2.5rem;
-    --key-height: 100px;
-    --key-font-size: 2.5rem;
-    --grid-gap: 8px;
+    --key-height: 14vh;
+    --key-font-size: 9vh;
+    --message-font-size: 9vh;
+    --cursor-height: 9vh;
+    --grid-gap: 1vh;
     --button-min-width: 64px;
-    --button-padding: 6px 16px;
+    --button-padding: 0.5vh 1.5vh;
   }
 }
 
 @media (min-width: 1024px) {
   :root {
-    --message-font-size: 3.5rem;
-    --cursor-height: 3.5rem;
-    --key-height: 125px;
-    --key-font-size: 3.5rem;
-    --grid-gap: 10px;
+    --key-height: 14vh;
+    --key-font-size: 9vh;
+    --message-font-size: 9vh;
+    --cursor-height: 9vh;
+    --grid-gap: 1vh;
     --button-min-width: 64px;
-    --button-padding: 6px 16px;
+    --button-padding: 0.5vh 1.5vh;
   }
 }
 
